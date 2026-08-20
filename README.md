@@ -531,28 +531,3 @@ Evaluation
 The central objective is to investigate how language models can provide a natural-language interface to structured clinical data **without giving the model unrestricted access to the underlying data source**.
 
 ---
-
-## Author
-
-**Eyasu Berhane Habte**
-
-M.Sc. Digital Engineering — Computer Science
-
-Interests:
-
-* Large Language Models
-* Machine Learning
-* Natural Language Processing
-* Retrieval-Augmented Generation
-* AI Agents
-* Medical Data Science
-* Secure AI Systems
-* Data Engineering
-
----
-
-## Disclaimer
-
-This repository is intended for research and educational purposes only.
-
-All clinical records used by this project are synthetic and generated using Synthea. No real patient data is included in the repository.
